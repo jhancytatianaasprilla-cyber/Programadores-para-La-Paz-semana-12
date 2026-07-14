@@ -1,0 +1,16 @@
+AUTOMATIZACICN CON n8n O TELEGRAM
+
+Evento que activa la automatizaciC3n: 
+Cuando se registra un nuevo apoyo en una causa.
+
+Mensaje que se envC-a:
+"pLlevamos [total de apoyos] apoyos. 
+Revisa el avance aquC-: [enlace de la causa]"
+
+InformaciC3n que NO debe enviarse por seguridad:
+- CC)dula de ciudadanC-a
+- NC:mero de telC)fono
+- DirecciC3n de residencia
+- Correo electrC3nico personal
+- Datos sensibles o comentarios privados de los usuarios
+
